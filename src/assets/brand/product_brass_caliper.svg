@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Precision machined brass vernier caliper elevation illustration">
+  <defs>
+    <linearGradient id="deskBgGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECE9E2" />
+      <stop offset="50%" stop-color="#E2DFD6" />
+      <stop offset="100%" stop-color="#D4D0C5" />
+    </linearGradient>
+    <linearGradient id="brassBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D6B167" />
+      <stop offset="45%" stop-color="#C29648" />
+      <stop offset="100%" stop-color="#9A712C" />
+    </linearGradient>
+    <linearGradient id="brassHighlight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E9CD8C" />
+      <stop offset="100%" stop-color="#B5893D" />
+    </linearGradient>
+    <linearGradient id="steelScale" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3F3F46" />
+      <stop offset="100%" stop-color="#18181B" />
+    </linearGradient>
+    <pattern id="draftGridDesk" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#18181B" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+    <filter id="instrumentShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#18181B" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#deskBgGradient)" />
+  <rect width="800" height="600" fill="url(#draftGridDesk)" />
+
+  <!-- Architectural frame & datum guides -->
+  <g stroke="#18181B" stroke-opacity="0.11" stroke-width="1" fill="none">
+    <rect x="36" y="36" width="728" height="528" rx="4" />
+    <line x1="90" y1="120" x2="710" y2="120" stroke-dasharray="3 5" />
+    <line x1="90" y1="480" x2="710" y2="480" stroke-dasharray="3 5" />
+    <line x1="168" y1="90" x2="168" y2="510" stroke-dasharray="3 5" />
+  </g>
+
+  <!-- Stone surface shadow block -->
+  <polygon points="108,426 692,426 724,474 76,474" fill="#CCC7BA" stroke="#B6B0A2" stroke-width="1" />
+  <rect x="76" y="474" width="648" height="24" fill="#BCB6A8" />
+
+  <!-- Precision Brass Vernier Caliper Assembly -->
+  <g filter="url(#instrumentShadow)" transform="translate(0, 12)">
+    <!-- Main graduated beam -->
+    <rect x="164" y="256" width="522" height="44" rx="2" fill="url(#brassBody)" stroke="#7D5A1F" stroke-width="1.2" />
+    <rect x="164" y="264" width="516" height="28" fill="url(#steelScale)" fill-opacity="0.08" />
+
+    <!-- Fixed left jaw (external & internal) -->
+    <path d="M 164 176 L 184 176 L 194 256 L 164 256 Z" fill="url(#brassHighlight)" stroke="#7D5A1F" stroke-width="1.2" />
+    <path d="M 164 300 L 198 300 L 198 398 C 198 418, 178 434, 164 446 Z" fill="url(#brassBody)" stroke="#7D5A1F" stroke-width="1.2" />
+
+    <!-- Movable vernier carriage -->
+    <g transform="translate(88, 0)">
+      <path d="M 176 176 L 196 176 L 196 256 L 166 256 Z" fill="url(#brassHighlight)" stroke="#7D5A1F" stroke-width="1.2" />
+      <path d="M 166 300 L 200 300 L 200 446 C 186 434, 166 418, 166 398 Z" fill="url(#brassBody)" stroke="#7D5A1F" stroke-width="1.2" />
+
+      <!-- Carriage housing -->
+      <rect x="166" y="246" width="142" height="64" rx="3" fill="url(#brassHighlight)" stroke="#7D5A1F" stroke-width="1.4" />
+      <rect x="178" y="258" width="118" height="40" rx="2" fill="#F4EFE4" stroke="#9A712C" stroke-width="1" />
+
+      <!-- Knurled thumb roller -->
+      <rect x="268" y="310" width="32" height="14" rx="2" fill="#8C6625" stroke="#684A16" stroke-width="1" />
+      <line x1="274" y1="310" x2="274" y2="324" stroke="#E9CD8C" stroke-width="1" />
+      <line x1="280" y1="310" x2="280" y2="324" stroke="#E9CD8C" stroke-width="1" />
+      <line x1="286" y1="310" x2="286" y2="324" stroke="#E9CD8C" stroke-width="1" />
+      <line x1="292" y1="310" x2="292" y2="324" stroke="#E9CD8C" stroke-width="1" />
+
+      <!-- Locking thumb screw -->
+      <rect x="228" y="232" width="14" height="14" rx="2" fill="#9A712C" stroke="#684A16" stroke-width="1" />
+      <rect x="222" y="222" width="26" height="10" rx="2" fill="url(#brassHighlight)" stroke="#684A16" stroke-width="1" />
+
+      <!-- Vernier fine scale tick marks -->
+      <g stroke="#18181B" stroke-width="1.1">
+        <line x1="190" y1="290" x2="190" y2="298" />
+        <line x1="198" y1="292" x2="198" y2="298" />
+        <line x1="206" y1="292" x2="206" y2="298" />
+        <line x1="214" y1="292" x2="214" y2="298" />
+        <line x1="222" y1="292" x2="222" y2="298" />
+        <line x1="230" y1="290" x2="230" y2="298" />
+        <line x1="238" y1="292" x2="238" y2="298" />
+        <line x1="246" y1="292" x2="246" y2="298" />
+        <line x1="254" y1="292" x2="254" y2="298" />
+        <line x1="262" y1="292" x2="262" y2="298" />
+        <line x1="270" y1="290" x2="270" y2="298" />
+      </g>
+    </g>
+
+    <!-- Depth rod extending at right end -->
+    <rect x="686" y="274" width="38" height="8" rx="1" fill="#A87E36" stroke="#7D5A1F" stroke-width="1" />
+
+    <!-- Main scale metric graduations along beam -->
+    <g stroke="#18181B" stroke-width="1.1" stroke-opacity="0.75">
+      <line x1="416" y1="256" x2="416" y2="270" />
+      <line x1="428" y1="256" x2="428" y2="265" />
+      <line x1="440" y1="256" x2="440" y2="265" />
+      <line x1="452" y1="256" x2="452" y2="265" />
+      <line x1="464" y1="256" x2="464" y2="265" />
+      <line x1="476" y1="256" x2="476" y2="270" />
+      <line x1="488" y1="256" x2="488" y2="265" />
+      <line x1="500" y1="256" x2="500" y2="265" />
+      <line x1="512" y1="256" x2="512" y2="265" />
+      <line x1="524" y1="256" x2="524" y2="265" />
+      <line x1="536" y1="256" x2="536" y2="270" />
+      <line x1="548" y1="256" x2="548" y2="265" />
+      <line x1="560" y1="256" x2="560" y2="265" />
+      <line x1="572" y1="256" x2="572" y2="265" />
+      <line x1="584" y1="256" x2="584" y2="265" />
+      <line x1="596" y1="256" x2="596" y2="270" />
+      <line x1="608" y1="256" x2="608" y2="265" />
+      <line x1="620" y1="256" x2="620" y2="265" />
+      <line x1="632" y1="256" x2="632" y2="265" />
+      <line x1="644" y1="256" x2="644" y2="265" />
+      <line x1="656" y1="256" x2="656" y2="270" />
+    </g>
+  </g>
+
+  <!-- Technical specification caption -->
+  <g font-family="monospace" font-size="11" fill="#57534E" fill-opacity="0.78">
+    <text x="64" y="54" text-anchor="start">INSTRUMENT 04</text>
+    <text x="736" y="54" text-anchor="end">TOLERANCE ±0.02 MM</text>
+    <text x="400" y="106" text-anchor="middle">SOLID C36000 MACHINED BRASS · 150 MM RANGE</text>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Morrow Objects",
+  "description": "Architectural hardware, lighting, and studio goods catalog engineered for 15,000-record scale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

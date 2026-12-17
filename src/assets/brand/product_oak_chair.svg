@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Architectural solid oak lounge chair elevation illustration">
+  <defs>
+    <linearGradient id="oakBgGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECE8DF" />
+      <stop offset="55%" stop-color="#E4DFD4" />
+      <stop offset="100%" stop-color="#D7D0C2" />
+    </linearGradient>
+    <linearGradient id="oakPlinth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D9D2C5" />
+      <stop offset="100%" stop-color="#C7BFB0" />
+    </linearGradient>
+    <linearGradient id="oakWoodMain" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A87E52" />
+      <stop offset="50%" stop-color="#BC9164" />
+      <stop offset="100%" stop-color="#8F673F" />
+    </linearGradient>
+    <linearGradient id="oakWoodDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7E5935" />
+      <stop offset="100%" stop-color="#614327" />
+    </linearGradient>
+    <linearGradient id="linenCushion" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F4EE" />
+      <stop offset="65%" stop-color="#E8E3D8" />
+      <stop offset="100%" stop-color="#D4CEC0" />
+    </linearGradient>
+    <pattern id="draftGridOak" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#18181B" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+    <filter id="chairShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#18181B" flood-opacity="0.16" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#oakBgGradient)" />
+  <rect width="800" height="600" fill="url(#draftGridOak)" />
+
+  <!-- Architectural backdrop frames and datum lines -->
+  <g stroke="#18181B" stroke-opacity="0.12" stroke-width="1" fill="none">
+    <line x1="64" y1="490" x2="736" y2="490" />
+    <line x1="120" y1="72" x2="120" y2="528" stroke-dasharray="4 6" />
+    <line x1="680" y1="72" x2="680" y2="528" stroke-dasharray="4 6" />
+    <line x1="210" y1="92" x2="590" y2="92" />
+    <line x1="210" y1="86" x2="210" y2="98" />
+    <line x1="590" y1="86" x2="590" y2="98" />
+    <rect x="36" y="36" width="728" height="528" rx="4" stroke-opacity="0.08" />
+  </g>
+
+  <!-- Travertine display plinth -->
+  <g>
+    <polygon points="150,470 650,470 692,508 108,508" fill="url(#oakPlinth)" stroke="#B5AD9E" stroke-width="1" />
+    <rect x="108" y="508" width="584" height="32" fill="#BDB5A6" />
+    <line x1="108" y1="508" x2="692" y2="508" stroke="#9F9687" stroke-width="1" />
+  </g>
+
+  <!-- Ground contact ellipse shadow -->
+  <ellipse cx="400" cy="480" rx="178" ry="18" fill="#18181B" fill-opacity="0.14" />
+
+  <!-- Sculptural Solid Oak Lounge Chair -->
+  <g filter="url(#chairShadow)">
+    <!-- Rear legs angled back -->
+    <polygon points="274,316 296,316 266,474 246,474" fill="url(#oakWoodDark)" />
+    <polygon points="504,316 526,316 554,474 534,474" fill="url(#oakWoodDark)" />
+
+    <!-- Under-seat structural stretcher rails -->
+    <rect x="266" y="346" width="268" height="14" rx="2" fill="url(#oakWoodDark)" />
+    <rect x="252" y="318" width="296" height="18" rx="3" fill="url(#oakWoodMain)" />
+
+    <!-- Steam-bent sculptural oak backrest -->
+    <path d="M 248 164 C 310 144, 490 144, 552 164 L 544 238 C 484 222, 316 222, 256 238 Z" fill="url(#oakWoodMain)" stroke="#7E5935" stroke-width="1.5" />
+    <path d="M 256 226 C 316 212, 484 212, 544 226" fill="none" stroke="#D5AE82" stroke-width="1.5" stroke-opacity="0.6" />
+
+    <!-- Backrest vertical spindles and joinery tenons -->
+    <rect x="262" y="232" width="16" height="92" rx="3" fill="url(#oakWoodMain)" />
+    <rect x="522" y="232" width="16" height="92" rx="3" fill="url(#oakWoodMain)" />
+    <rect x="392" y="224" width="16" height="98" rx="3" fill="url(#oakWoodDark)" />
+
+    <!-- Armrests wrapping continuously from back posts -->
+    <path d="M 234 274 C 234 260, 254 256, 278 256 L 310 256 L 310 278 L 266 278 C 254 278, 250 284, 250 296 L 250 478 L 230 478 L 230 294 C 230 282, 232 278, 234 274 Z" fill="url(#oakWoodMain)" stroke="#7E5935" stroke-width="1" />
+    <path d="M 566 274 C 566 260, 546 256, 522 256 L 490 256 L 490 278 L 534 278 C 546 278, 550 284, 550 296 L 550 478 L 570 478 L 570 294 C 570 282, 568 278, 566 274 Z" fill="url(#oakWoodMain)" stroke="#7E5935" stroke-width="1" />
+
+    <!-- Upholstered Belgian linen seat cushion -->
+    <path d="M 262 308 C 262 294, 276 286, 294 286 L 506 286 C 524 286, 538 294, 538 308 L 542 326 L 258 326 Z" fill="url(#linenCushion)" stroke="#B8B1A2" stroke-width="1.2" />
+    <path d="M 272 304 L 528 304" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.5" />
+
+    <!-- Front turned tapered legs -->
+    <polygon points="230,326 254,326 248,478 232,478" fill="url(#oakWoodMain)" />
+    <polygon points="546,326 570,326 568,478 552,478" fill="url(#oakWoodMain)" />
+
+    <!-- Brass dowel accents at mortise joints -->
+    <circle cx="242" cy="326" r="3" fill="#B48A4E" />
+    <circle cx="558" cy="326" r="3" fill="#B48A4E" />
+    <circle cx="270" cy="196" r="2.5" fill="#B48A4E" />
+    <circle cx="530" cy="196" r="2.5" fill="#B48A4E" />
+  </g>
+
+  <!-- Subtle architectural measurement markers -->
+  <g font-family="monospace" font-size="11" fill="#57534E" fill-opacity="0.75">
+    <text x="400" y="82" text-anchor="middle">W 610 MM · H 765 MM · KILN-DRIED EUROPEAN OAK</text>
+    <text x="64" y="54" text-anchor="start">ELEVATION 01</text>
+    <text x="736" y="54" text-anchor="end">SCALE 1:10</text>
+  </g>
+</svg>
